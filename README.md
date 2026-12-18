@@ -2,12 +2,9 @@
 
 面向冷链/专线物流的运费计算与报价管理平台：以「区域 × 车型」矩阵配置运价，自动计算发货单运费与其他附加费，支持发货单图片 OCR 录入、报价单版本管理、合并计费与回执单跟踪。
 
-![数据看板](docs/screenshots/01-dashboard.png)
-
-> 更多界面截图见 [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md)。
-
 ## 目录
 
+- [系统截图](#系统截图)
 - [技术栈](#技术栈)
 - [目录结构](#目录结构)
 - [核心业务能力](#核心业务能力)
@@ -16,6 +13,62 @@
 - [API 概览](#api-概览)
 - [已知限制](#已知限制)
 - [许可](#许可)
+
+## 系统截图
+
+### 数据看板
+
+按月统计订单量、运费总额、其他费用、合计金额、总重量与客户数，含运费趋势折线与区域分布环形图。
+
+![数据看板](docs/screenshots/01-dashboard.png)
+
+### 发货单管理
+
+支持图片 OCR 识别录入与手动录入；按发货单号、客户、销售、省市区、联系人、发货日期区间多条件检索。
+
+![发货单管理](docs/screenshots/02-orders.png)
+
+### 运费规则配置
+
+按「区域 × 车型」矩阵配置运价，支持阶梯单价、阶梯固定价与一口价。
+
+![运费规则](docs/screenshots/09-freight-rules.png)
+
+### 报价管理
+
+由发货单自动生成报价单，带版本号与变更历史，支持重算、批量发票状态与 Excel 导出。
+
+![报价单列表](docs/screenshots/04-quotation-list.png)
+
+### 客户管理
+
+![客户管理](docs/screenshots/07-customers.png)
+
+### 合并计费
+
+同一客户的多张发货单合并为一个计费组，合并前可预览金额。
+
+![合并计费](docs/screenshots/05-order-merge.png)
+
+### 回执单对比
+
+登记运输单号、收货日期与货损情况，自动比对预计与实到达时间。
+
+![回执单对比](docs/screenshots/06-receipt.png)
+
+### 运输周期
+
+按省市配置运期天数，用于推算预计到达日期与交付及时率。
+
+![运输周期](docs/screenshots/11-transport-cycles.png)
+
+### 登录
+
+![登录页](docs/screenshots/00-login.png)
+
+> 完整 15 张截图（含车型管理、其他费用、数据导出、系统设置等）见 [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md)。
+
+## 技术栈
 
 | 层 | 技术 |
 | --- | --- |
