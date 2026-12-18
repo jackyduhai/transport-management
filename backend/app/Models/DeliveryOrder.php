@@ -167,11 +167,10 @@ class DeliveryOrder extends Model
         return implode('', $parts);
     }
 
-    // 客户管理模块已移除，取消 customer 关联
-    // public function customer()
-    // {
-    //     return $this->belongsTo(Customer::class);
-    // }
+    public function customer()
+    {
+        return $this->belongsTo(Customer::class);
+    }
 
     public function vehicleType()
     {

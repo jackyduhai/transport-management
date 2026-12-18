@@ -18,8 +18,21 @@ import lazyLoad from './directives/lazyLoad'
 import App from './App.vue'
 import router from './router'
 import request from './utils/request'
+import axios from 'axios'
 
 const app = createApp(App)
+
+// 全局 axios 默认请求头：不少页面直接使用裸 axios（而非 utils/request 封装），
+// 若不带 Authorization，请求会被后端 401 拒绝，表现为列表「暂无数据」。
+// 在这里统一注入，避免逐个页面修改；请求时以 localStorage 中的最新 token 为准。
+axios.interceptors.request.use((config) => {
+  const token = localStorage.getItem('token')
+  if (token && !config.headers?.Authorization) {
+    config.headers = config.headers || {}
+    config.headers.Authorization = `Bearer ${token}`
+  }
+  return config
+})
 
 // 注册所有图标（按需加载优化）
 const commonIcons = [

@@ -125,7 +125,7 @@ deploy_stage/
 freight-system-deploy/
 freight-system-deploy-*.zip
 qa-output/
-docs/
+# docs/ 已纳入版本库（开源文档与截图），不再整体忽略
 assets/
 *.bat
 *.ps1

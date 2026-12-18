@@ -2,7 +2,20 @@
 
 面向冷链/专线物流的运费计算与报价管理平台：以「区域 × 车型」矩阵配置运价，自动计算发货单运费与其他附加费，支持发货单图片 OCR 录入、报价单版本管理、合并计费与回执单跟踪。
 
-## 技术栈
+![数据看板](docs/screenshots/01-dashboard.png)
+
+> 更多界面截图见 [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md)。
+
+## 目录
+
+- [技术栈](#技术栈)
+- [目录结构](#目录结构)
+- [核心业务能力](#核心业务能力)
+- [快速开始](#快速开始)
+- [测试](#测试)
+- [API 概览](#api-概览)
+- [已知限制](#已知限制)
+- [许可](#许可)
 
 | 层 | 技术 |
 | --- | --- |
@@ -39,6 +52,13 @@ frontend/                Vue 3 前端
 │   ├── stores/                  Pinia 状态
 │   └── router/                  路由与权限守卫
 └── vite.config.js               构建与开发代理配置
+
+docs/                    项目文档
+├── SCREENSHOTS.md               全部界面截图
+├── screenshots/                 截图文件（PNG）
+├── prd/                         产品需求文档（v1 ~ v4 演进）
+├── design/                      架构、数据库、前端规范
+└── api/                         API 规范
 ```
 
 ## 核心业务能力
@@ -77,6 +97,22 @@ php artisan migrate --seed
 
 php artisan serve           # 默认 http://localhost:8000
 ```
+
+默认账号（由 `UserSeeder` 创建）：
+
+| 账号 | 密码 | 角色 |
+| --- | --- | --- |
+| `admin` | `admin123` | 管理员（全部权限） |
+| `operator` | `operator123` | 操作员（客户/产品/订单/报价） |
+| `viewer` | `viewer123` | 只读 |
+
+想先看有数据的界面，可导入演示数据（会在近 90 天内生成发货单、报价单、运费规则、运输周期等）：
+
+```bash
+php scripts/make-demo-data.php
+```
+
+> 该脚本会清空并重建订单、报价单与规则类数据，**请勿在生产库执行**。
 
 使用 MySQL 时，在 `.env` 中启用：
 
