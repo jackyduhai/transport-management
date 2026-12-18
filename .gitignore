@@ -20,6 +20,10 @@ Thumbs.db
 
 # Logs
 logs/
+# Laravel 的 storage/logs 目录必须存在（启动依赖），只忽略其中的日志内容
+!backend/storage/logs/
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
 *.log
 
 # Runtime data
@@ -38,11 +42,18 @@ coverage/
 # Laravel backend
 backend/vendor/
 backend/vendor.rar
+# 注意：以下目录必须保留（Laravel 启动依赖），只忽略其中的生成物，
+# 目录本身由各自的 .gitignore 占位文件（内容 "*\n!.gitignore"）保留在仓库中。
 backend/bootstrap/cache/*.php
-backend/storage/framework/cache/data/
-backend/storage/framework/sessions/
-backend/storage/framework/views/
-backend/storage/logs/
+!backend/bootstrap/cache/.gitignore
+backend/storage/framework/cache/data/*
+!backend/storage/framework/cache/data/.gitignore
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitignore
+backend/storage/framework/views/*
+!backend/storage/framework/views/.gitignore
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
 backend/storage/*.key
 backend/storage/app/public/delivery_orders/ocr/
 backend/storage/uploads/
