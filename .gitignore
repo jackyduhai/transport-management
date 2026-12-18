@@ -1,0 +1,148 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+
+# Misc
+.env.local
+.env.*.local
+
+# Laravel backend
+backend/vendor/
+backend/vendor.rar
+backend/bootstrap/cache/*.php
+backend/storage/framework/cache/data/
+backend/storage/framework/sessions/
+backend/storage/framework/views/
+backend/storage/logs/
+backend/storage/*.key
+backend/storage/app/public/delivery_orders/ocr/
+backend/storage/uploads/
+backend/storage/app/mockdb/
+backend/storage/app/baidu_ocr_token.json
+backend/database/database.sqlite
+backend/database/database.sqlite.backup_*
+backend/database/database_export.sql
+backend/database/*.backup
+backend/.phpunit.result.cache
+
+# 环境配置（包含敏感信息，禁止提交）
+backend/.env
+backend/.env.backup
+backend/.env.example.bak
+backend/.env.production
+frontend/.env.production
+frontend/.env.development
+
+# Frontend build artifacts
+frontend/dist/
+frontend/old_dist/
+frontend/dist-changes*.txt
+frontend/dist*.zip
+frontend/vite.config.js.timestamp-*.mjs
+frontend/screenshots/
+frontend/fix-index-html.php
+frontend/nginx.conf
+frontend/deploy-cdn.sh
+frontend/test_format.html
+
+# 调试 / 备份残留
+*.bak
+*.backup
+*.patch
+*.zip
+*.rar
+*.log
+backend/test_*
+backend/debug_*
+backend/_tmp_*
+backend/install_guzzle.php
+backend/ocr_service.py
+backend/database/test_*
+backend/database/check_*
+backend/database/fix_*
+backend/database/add_*.php
+backend/database/create_users_table.php
+backend/database/create_missing_tables.sql
+backend/database/diagnose_*
+backend/database/export_*
+backend/database/list_all_tables.php
+backend/database/seed_admin.php
+backend/database/setup_ocr_server.php
+backend/database/switch_to_mock_ocr.php
+backend/database/update_ocr_config.php
+backend/public/test*.php
+backend/public/api*.php
+backend/public/router.php
+frontend_stage/
+frontend/src/views/*.check*.js
+frontend/src/views/*.debug.js
+frontend/src/views/*.bak
+frontend/src/views/*.backup
+
+# 部署 / 运维产物
+deploy/
+deploy_stage/
+freight-system-deploy/
+freight-system-deploy-*.zip
+qa-output/
+docs/
+assets/
+*.bat
+*.ps1
+*.sh
+DEPLOYMENT.md
+deploy.sh
+orders_backup.vue
+frontend_changes.txt
+sync-to-cloud.zip
+upload_dist.ps1
+fix_site.ps1
+restore_frontend.ps1
+configure-xampp*.bat
+setup-xampp*.bat
+deploy-to-server.bat
+xampp-apache-config.txt
+
+# DSH 台账（本地开发记忆，不入库）
+.dsh-ledger.json
+LEDGER.md
+DECISIONS.md
+JOURNAL.md
+GOALS.md
+LESSONS.md
+_ledger-archive/
+_ledger-log/
+_stash/
+_handoff/
+
+# 一次性数据维护工具（不属于程序代码）
+frontend/public/cleanup-duplicate-orders.html

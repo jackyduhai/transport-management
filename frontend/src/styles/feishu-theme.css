@@ -1,0 +1,363 @@
+/* 飞书设计系统 - 主题样式 */
+
+:root {
+  /* 主色调 */
+  --feishu-primary: #3370FF;
+  --feishu-primary-hover: #2B5FD9;
+  --feishu-primary-active: #2450B3;
+  --feishu-primary-light: #E8F1FF;
+  --feishu-primary-light-hover: #D6E6FF;
+
+  /* 功能色 */
+  --feishu-success: #34C759;
+  --feishu-success-light: #E8F9EC;
+  --feishu-warning: #F5A623;
+  --feishu-warning-light: #FDF4E3;
+  --feishu-error: #F54A45;
+  --feishu-error-light: #FFEBEA;
+  --feishu-info: #3370FF;
+  --feishu-info-light: #E8F1FF;
+
+  /* 中性色 */
+  --feishu-gray-1: #1F2329;
+  --feishu-gray-2: #4E5969;
+  --feishu-gray-3: #8F959E;
+  --feishu-gray-4: #BBBFC4;
+  --feishu-gray-5: #DEE0E3;
+  --feishu-gray-6: #EBECED;
+  --feishu-gray-7: #F2F3F5;
+  --feishu-gray-8: #F7F8F9;
+  --feishu-white: #FFFFFF;
+
+  /* 文字颜色 */
+  --feishu-text-primary: #1F2329;
+  --feishu-text-secondary: #4E5969;
+  --feishu-text-tertiary: #8F959E;
+  --feishu-text-disabled: #BBBFC4;
+  --feishu-text-link: #3370FF;
+  --feishu-text-white: #FFFFFF;
+
+  /* 背景颜色 */
+  --feishu-bg-primary: #FFFFFF;
+  --feishu-bg-secondary: #F7F8F9;
+  --feishu-bg-tertiary: #F2F3F5;
+
+  /* 边框颜色 */
+  --feishu-border: #DEE0E3;
+  --feishu-border-light: #EBECED;
+
+  /* 间距系统 (4px基准) */
+  --feishu-space-1: 4px;
+  --feishu-space-2: 8px;
+  --feishu-space-3: 12px;
+  --feishu-space-4: 16px;
+  --feishu-space-5: 20px;
+  --feishu-space-6: 24px;
+  --feishu-space-8: 32px;
+  --feishu-space-10: 40px;
+  --feishu-space-12: 48px;
+
+  /* 字体 */
+  --feishu-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* 字号 */
+  --feishu-font-size-xs: 12px;
+  --feishu-font-size-sm: 13px;
+  --feishu-font-size-base: 14px;
+  --feishu-font-size-lg: 16px;
+  --feishu-font-size-xl: 18px;
+  --feishu-font-size-2xl: 20px;
+  --feishu-font-size-3xl: 24px;
+
+  /* 圆角 */
+  --feishu-radius-sm: 2px;
+  --feishu-radius-base: 4px;
+  --feishu-radius-lg: 8px;
+
+  /* 阴影 */
+  --feishu-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --feishu-shadow-base: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --feishu-shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* 全局样式覆盖 */
+* {
+  font-family: var(--feishu-font-family);
+}
+
+/* 按钮样式 - 主按钮 */
+.btn-primary {
+  background-color: var(--feishu-primary);
+  border-color: var(--feishu-primary);
+  color: var(--feishu-text-white);
+  border-radius: var(--feishu-radius-base);
+  height: 32px;
+  padding: 0 16px;
+  font-size: var(--feishu-font-size-base);
+  transition: all 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: var(--feishu-primary-hover);
+  border-color: var(--feishu-primary-hover);
+}
+
+.btn-primary:active {
+  background-color: var(--feishu-primary-active);
+  border-color: var(--feishu-primary-active);
+}
+
+.btn-primary:disabled {
+  background-color: #BBD6FF;
+  border-color: #BBD6FF;
+  color: var(--feishu-text-white);
+}
+
+/* 按钮样式 - 次按钮 */
+.btn-secondary {
+  background-color: var(--feishu-white);
+  border: 1px solid var(--feishu-border);
+  color: var(--feishu-text-primary);
+  border-radius: var(--feishu-radius-base);
+  height: 32px;
+  padding: 0 16px;
+  font-size: var(--feishu-font-size-base);
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: var(--feishu-bg-tertiary);
+}
+
+.btn-secondary:active {
+  background-color: var(--feishu-gray-6);
+}
+
+/* 按钮样式 - 文字按钮 */
+.btn-text {
+  background-color: transparent;
+  border: none;
+  color: var(--feishu-primary);
+  height: 32px;
+  padding: 0 8px;
+  font-size: var(--feishu-font-size-base);
+  transition: all 0.2s;
+}
+
+.btn-text:hover {
+  background-color: var(--feishu-primary-light);
+}
+
+.btn-text:active {
+  background-color: var(--feishu-primary-light-hover);
+}
+
+/* 危险按钮 */
+.btn-danger {
+  background-color: var(--feishu-error);
+  border-color: var(--feishu-error);
+  color: var(--feishu-text-white);
+}
+
+.btn-danger:hover {
+  background-color: #D93A36;
+  border-color: #D93A36;
+}
+
+/* 输入框样式 */
+.input-feishu {
+  height: 32px;
+  border: 1px solid var(--feishu-border);
+  border-radius: var(--feishu-radius-base);
+  padding: 0 12px;
+  font-size: var(--feishu-font-size-base);
+  color: var(--feishu-text-primary);
+  transition: all 0.2s;
+}
+
+.input-feishu::placeholder {
+  color: var(--feishu-text-tertiary);
+}
+
+.input-feishu:focus {
+  border-color: var(--feishu-primary);
+  box-shadow: 0 0 0 2px rgba(51, 112, 255, 0.2);
+  outline: none;
+}
+
+.input-feishu:hover {
+  border-color: var(--feishu-gray-3);
+}
+
+.input-feishu:disabled {
+  background-color: var(--feishu-bg-secondary);
+  color: var(--feishu-text-disabled);
+}
+
+/* 卡片样式 */
+.card-feishu {
+  background-color: var(--feishu-white);
+  border-radius: var(--feishu-radius-lg);
+  box-shadow: var(--feishu-shadow-sm);
+  border: 1px solid var(--feishu-border-light);
+}
+
+.card-feishu .card-header {
+  padding: var(--feishu-space-5);
+  border-bottom: 1px solid var(--feishu-border-light);
+  font-size: var(--feishu-font-size-lg);
+  font-weight: 600;
+  color: var(--feishu-text-primary);
+}
+
+.card-feishu .card-body {
+  padding: var(--feishu-space-5);
+}
+
+/* 表格样式 */
+.table-feishu {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-feishu th {
+  background-color: var(--feishu-bg-secondary);
+  color: var(--feishu-text-secondary);
+  font-size: var(--feishu-font-size-base);
+  font-weight: 600;
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--feishu-border-light);
+}
+
+.table-feishu td {
+  padding: 16px;
+  font-size: var(--feishu-font-size-base);
+  color: var(--feishu-text-primary);
+  border-bottom: 1px solid var(--feishu-border-light);
+}
+
+.table-feishu tr:hover td {
+  background-color: var(--feishu-bg-tertiary);
+}
+
+/* 标签样式 */
+.tag-feishu {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: var(--feishu-radius-sm);
+  font-size: var(--feishu-font-size-xs);
+  font-weight: 500;
+}
+
+.tag-primary {
+  background-color: var(--feishu-primary-light);
+  color: var(--feishu-primary);
+}
+
+.tag-success {
+  background-color: var(--feishu-success-light);
+  color: var(--feishu-success);
+}
+
+.tag-warning {
+  background-color: var(--feishu-warning-light);
+  color: var(--feishu-warning);
+}
+
+.tag-error {
+  background-color: var(--feishu-error-light);
+  color: var(--feishu-error);
+}
+
+/* 分页样式 */
+.pagination-feishu {
+  display: flex;
+  align-items: center;
+  gap: var(--feishu-space-2);
+}
+
+.pagination-feishu .page-btn {
+  min-width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--feishu-border);
+  border-radius: var(--feishu-radius-base);
+  background-color: var(--feishu-white);
+  color: var(--feishu-text-primary);
+  font-size: var(--feishu-font-size-base);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pagination-feishu .page-btn:hover {
+  background-color: var(--feishu-bg-tertiary);
+}
+
+.pagination-feishu .page-btn.active {
+  background-color: var(--feishu-primary);
+  border-color: var(--feishu-primary);
+  color: var(--feishu-text-white);
+}
+
+.pagination-feishu .page-btn:disabled {
+  background-color: var(--feishu-bg-secondary);
+  color: var(--feishu-text-disabled);
+  cursor: not-allowed;
+}
+
+/* 链接样式 */
+.link-feishu {
+  color: var(--feishu-primary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.link-feishu:hover {
+  color: var(--feishu-primary-hover);
+  text-decoration: underline;
+}
+
+/* 文本样式 */
+.text-primary {
+  color: var(--feishu-text-primary);
+}
+
+.text-secondary {
+  color: var(--feishu-text-secondary);
+}
+
+.text-tertiary {
+  color: var(--feishu-text-tertiary);
+}
+
+.text-disabled {
+  color: var(--feishu-text-disabled);
+}
+
+/* 页面布局 */
+.page-container {
+  padding: var(--feishu-space-6);
+  background-color: var(--feishu-bg-secondary);
+  min-height: 100vh;
+}
+
+.page-header {
+  margin-bottom: var(--feishu-space-6);
+}
+
+.page-title {
+  font-size: var(--feishu-font-size-2xl);
+  font-weight: 600;
+  color: var(--feishu-text-primary);
+}
+
+.page-content {
+  background-color: var(--feishu-white);
+  border-radius: var(--feishu-radius-lg);
+  padding: var(--feishu-space-6);
+}
